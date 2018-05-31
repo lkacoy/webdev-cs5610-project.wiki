@@ -1,0 +1,4 @@
+Hi, my name is Lexi Kacoyannakis and I will be completing the CS5610 Web Development project by myself.
+
+**Research**
+Please click [here](https://github.com/lkacoy/webdev-cs5610-project/wiki/RESEARCH) to view my research topics for this project.
