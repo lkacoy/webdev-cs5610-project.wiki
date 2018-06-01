@@ -79,5 +79,6 @@ Roles would include: <br/>
     * Company - create, edit, and remove job postings <br/>
 
 ### Data source(s)
-[https://jobs.github.com/api](https://jobs.github.com/api)
+[https://jobs.github.com/api](https://jobs.github.com/api) <br/>
+[https://www.programmableweb.com/api/indeed](https://www.programmableweb.com/api/indeed)
 ***
