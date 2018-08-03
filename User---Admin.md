@@ -1,0 +1,1 @@
+The Admin user is the administrative user in the project.
