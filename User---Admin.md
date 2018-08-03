@@ -1,1 +1,7 @@
-The Admin user is the administrative user in the project.
+The Admin user is the administrative user in the project. When an admin user logs in, he/she will be redirected to the profile page. An admin user can update the credentials for the account, and add an email or any other personal information that could be needed.
+
+Admin users can search for blog posts. This can be accomplished by clicking the 'Home' link at the bottom of the profile page. This will redirect the admin user to the home page of the website and they should see information about blog users or recent posts. The admin user can click the links in these sections and will be redirected to view. If the admin user clicks on a post, the blog post will be displayed with information about who wrote the post, the date it was published, and the post itself. 
+
+The admin user will also be able to see the comments for a particular post underneath it. For each comment, the admin user will be able to a trash can (delete) button next to the comment author's name. If an admin user sees a particular comment that they do not approve of, the admin user has the ability to delete the comment. Upon deleting the comment, the page will reload, displaying the blog post and the list of comments (without the newly deleted comment).
+
+The admin user can also delete a blog post if it is deemed inappropriate. In the upper right hand corner, a red trash can button should appear. If an admin user clicks this button, the post will be deleted and the page will be redirected to the home screen.
