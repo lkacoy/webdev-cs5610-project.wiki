@@ -1,0 +1,1 @@
+The third-party API that I chose to integrate with my project is the Tumblr API.
