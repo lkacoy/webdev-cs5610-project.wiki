@@ -1,1 +1,3 @@
-Alice is a BlogFollower.
+Alice is a BlogFollower. This means that she can view and search for blog posts. She can also comment on blog posts and edit or delete her comments. Alice, like an anonymous user, can also search and view Tumblr posts. 
+
+Alice can share her favorite blog posts. If she is on a single post view, she can see a blue share button next to the published date towards the top of the screen. If she wants to view a list of any posts that she has shared, she must go her Profile screen (<urlname>/profile) and click the link that says "View Shared Posts". This will route to the '/shares/<userId>' screen and display all of the posts that Alice has shared in the past.
