@@ -1,1 +1,3 @@
-Dan is a BlogFollower.
+Dan is a BlogFollower. This means that he can view and search for blog posts. He can also comment on blog posts and edit or delete his comments. Dan, like an anonymous user, can also search and view Tumblr posts.
+
+Dan can share his favorite blog posts. If he is on a single post view, he can see a blue share button next to the published date towards the top of the screen. If he wants to view a list of any posts that he has shared, he must go his Profile screen (/profile) and click the link that says "View Shared Posts". This will route to the '/shares/' screen and display all of the posts that Dan has shared in the past.
