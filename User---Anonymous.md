@@ -1,0 +1,1 @@
+Anonymous users can search and view blog posts.
