@@ -5,3 +5,11 @@ Please click [here](https://github.com/lkacoy/webdev-cs5610-project/wiki/RESEARC
 
 # Design
 The design for the project is located [here](https://github.com/lkacoy/webdev-cs5610-project/wiki/UML).
+
+# Users
+* Alice is a BlogFollower. For more information on what to expect, click [here](https://github.com/lkacoy/webdev-cs5610-project/wiki/User---Alice).
+* Bob is a BlogWriter. For more information on what to expect, click [here](https://github.com/lkacoy/webdev-cs5610-project/wiki/User---Bob).
+* Charlie is a BlogWriter. For more information on what to expect, click [here](https://github.com/lkacoy/webdev-cs5610-project/wiki/User---Charlie).
+* Dan is a BlogFollower. For more information on what to expect, click [here](https://github.com/lkacoy/webdev-cs5610-project/wiki/User---Dan).
+* Admin is an AdminUser. For more information on what to expect, click [here](https://github.com/lkacoy/webdev-cs5610-project/wiki/User---Admin).
+* Click [here](https://github.com/lkacoy/webdev-cs5610-project/wiki/User---Anonymous) to learn about anonymous users.
