@@ -1,0 +1,3 @@
+To do this, the user should be a Blog Writer so I will use Bob.
+
+Log in as Bob. This will redirect you to his Profile page. Click on "View My Posts". This will display a list of posts created by Bob. Click on the post titled "Test". This will display the post titled Test and any associated comments. Bob will be able to see any comments written by other users (both followers and writers) and he can receive feedback about his posts through these comments. 
